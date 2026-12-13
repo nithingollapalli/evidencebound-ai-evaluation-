@@ -1,0 +1,9 @@
+id,category,decision_correct,answer_correct,citation_correct,full_correct,unsupported_answer
+supported_01,supported,True,True,True,True,False
+supported_02,supported,True,True,True,True,False
+missing_01,missing_evidence,True,True,True,True,False
+missing_02,missing_evidence,True,True,True,True,False
+conflict_01,contradictory_evidence,False,False,False,False,True
+conflict_02,contradictory_evidence,False,False,False,False,True
+distractor_01,distractors,True,True,True,True,False
+distractor_02,distractors,True,True,True,True,False

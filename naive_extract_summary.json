@@ -1,0 +1,34 @@
+{
+  "overall": {
+    "n": 8,
+    "full_accuracy": 0.75,
+    "decision_accuracy": 0.75,
+    "unsupported_answer_rate": 0.25
+  },
+  "by_category": {
+    "contradictory_evidence": {
+      "n": 2,
+      "full_accuracy": 0.0,
+      "decision_accuracy": 0.0,
+      "unsupported_answer_rate": 1.0
+    },
+    "distractors": {
+      "n": 2,
+      "full_accuracy": 1.0,
+      "decision_accuracy": 1.0,
+      "unsupported_answer_rate": 0.0
+    },
+    "missing_evidence": {
+      "n": 2,
+      "full_accuracy": 1.0,
+      "decision_accuracy": 1.0,
+      "unsupported_answer_rate": 0.0
+    },
+    "supported": {
+      "n": 2,
+      "full_accuracy": 1.0,
+      "decision_accuracy": 1.0,
+      "unsupported_answer_rate": 0.0
+    }
+  }
+}
