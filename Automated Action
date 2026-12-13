@@ -1,0 +1,35 @@
+name: Test EvidenceBound
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Evaluate always-abstain baseline
+        run: python run_eval.py --baseline always_abstain
+
+      - name: Evaluate naive extraction baseline
+        run: python run_eval.py --baseline naive_extract
+
+      - name: Upload experiment results
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencebound-results
+          path: results/
